@@ -1,0 +1,13 @@
+order,method,start_rmse,end_rmse,interior_rmse,start_settling_ms
+2,"Causal, zero state",0.0898082,0,2.49958e-10,25
+2,"Causal, steady-state start",0.0919778,0,3.56738e-10,22
+2,"FB plain (no pad, zero state)",0.0438062,0.131151,4.59979e-10,19
+2,FB odd pad + init. state,0.00368024,0.00636793,5.0451e-11,9
+4,"Causal, zero state",0.100809,0,1.8019e-06,42
+4,"Causal, steady-state start",0.203576,0,1.3154e-06,36
+4,"FB plain (no pad, zero state)",0.0504308,0.137154,8.93023e-07,30
+4,FB odd pad + init. state,0.00342131,0.0147377,2.46784e-07,6
+8,"Causal, zero state",0.176424,0,0.000258564,78
+8,"Causal, steady-state start",0.456004,0,0.000130514,70
+8,"FB plain (no pad, zero state)",0.0534364,0.188073,0.000201655,43
+8,FB odd pad + init. state,0.00130713,0.0216137,2.9387e-05,0
