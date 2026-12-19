@@ -4,7 +4,7 @@ How much does a low-pass filter delay a signal? At 20 Hz, the Butterworth filter
 
 The second pass also squared the magnitude response (`|H(f)|^2`), doubling stopband attenuation in dB and lowering the `-3 dB` cutoff unless compensated. The reverse pass needs future samples, so this method works offline.
 
-*Md. Rizaful Islam · EEE 4242, Digital Signal Processing Sessional · Department of EEE, JUST*
+
 
 For this individual coursework project, I implemented the filters, steady-state initialization (`zi`), frequency response and boundary extension in NumPy in `dsp_filters.py`. I used `scipy.signal.butter` to generate second-order section (SOS) coefficients and checked my implementation against `sosfilt`, `sosfilt_zi`, `sosfiltfilt` and `sosfreqz`. The [original course report](docs/EEE_4242_Project_15_Report.pdf) describes the project.
 
